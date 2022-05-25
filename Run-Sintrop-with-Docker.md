@@ -41,7 +41,7 @@ Result
   ```
 - Run
   ```
-  npm install`
+  npm install
   ```
 
 ## Run specs to check configurations
@@ -50,6 +50,6 @@ Result
   ```
   truffle test
   ```
-  - Is expected to run spec with sucsess
+  - Is expected to run spec with success
   ![image](https://user-images.githubusercontent.com/38266228/170306955-d4778937-9ed8-41a6-a602-c64b73494f31.png)
 
