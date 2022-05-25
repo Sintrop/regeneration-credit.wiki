@@ -10,9 +10,15 @@ Result
 
 ## Build project
 
-- First enter to the project: `cd core-contracts/`
+- First enter to the project
+  ```
+    cd core-contracts/
+  ```
 
-- Build the project: `docker-compose up -d --build`
+- Build the project
+  ```
+   docker-compose up -d --build
+  ```
   - This process will install automatically:
     - Truffle
     - Ganache
@@ -26,12 +32,21 @@ Response
 
 ## Enter to the container
 
-- To the to the container run: `docker exec -it SINTROP-APP bash`
-- Run `npm install`
+- To the to the container run
+  ```
+   docker exec -it SINTROP-APP bash
+  ```
+- Run
+  ```
+  npm install`
+  ```
 
 ## Run specs to check configurations
 
-- To run the specs run: `truffle test` <br>
+- To run the specs run
+  ```
+  truffle test
+  ```
 Is expected to run spec with sucsess
 ![image](https://user-images.githubusercontent.com/38266228/170306955-d4778937-9ed8-41a6-a602-c64b73494f31.png)
 
