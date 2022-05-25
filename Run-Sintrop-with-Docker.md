@@ -24,3 +24,14 @@ Response
 - Now you have the project running! Check it with: `docker-compose ps`
 ![image](https://user-images.githubusercontent.com/38266228/170305596-9e1c8a02-6a19-4379-960e-e8c3b8e16f76.png)
 
+## Enter to the container
+
+- To the to the container run: `docker exec -it SINTROP-APP bash`
+- Run `npm install`
+
+## Run specs to check configurations
+
+- To run the specs run: `truffle test` <br>
+Is expected to run spec with sucsess
+![image](https://user-images.githubusercontent.com/38266228/170306955-d4778937-9ed8-41a6-a602-c64b73494f31.png)
+
