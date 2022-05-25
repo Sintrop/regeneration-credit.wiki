@@ -23,12 +23,15 @@ Result
     - Truffle
     - Ganache
 
-Response
-![image](https://user-images.githubusercontent.com/38266228/170305494-1fcb7260-31cb-4d5f-988a-7dc629b81508.png)
+  Response
+  ![image](https://user-images.githubusercontent.com/38266228/170305494-1fcb7260-31cb-4d5f-988a-7dc629b81508.png)
 
 
-- Now you have the project running! Check it with: `docker-compose ps`
-![image](https://user-images.githubusercontent.com/38266228/170305596-9e1c8a02-6a19-4379-960e-e8c3b8e16f76.png)
+- Now you have the project running! Check it with
+  ```
+  docker-compose ps
+  ```
+  ![image](https://user-images.githubusercontent.com/38266228/170305596-9e1c8a02-6a19-4379-960e-e8c3b8e16f76.png)
 
 ## Enter to the container
 
@@ -47,6 +50,6 @@ Response
   ```
   truffle test
   ```
-Is expected to run spec with sucsess
-![image](https://user-images.githubusercontent.com/38266228/170306955-d4778937-9ed8-41a6-a602-c64b73494f31.png)
+  - Is expected to run spec with sucsess
+  ![image](https://user-images.githubusercontent.com/38266228/170306955-d4778937-9ed8-41a6-a602-c64b73494f31.png)
 
